@@ -1,0 +1,8 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["ticklayer-dev"],
+  "name": "ZeroTerm MCP Server",
+  "homepage": "https://www.zeroterm.com",
+  "endpoint": "https://www.zeroterm.com/mcp",
+  "protocolVersion": "2025-03-26"
+}

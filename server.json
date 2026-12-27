@@ -1,0 +1,50 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.zeroterm/zeroterm",
+  "title": "ZeroTerm Financial Data & BYOK Terminal",
+  "description": "Zero-JS SEC EDGAR, Treasury, Twelve Data EOD, quant/insiders/dividends/RRG & 4-provider BYOK MCP.",
+  "version": "2.0.0",
+  "websiteUrl": "https://www.zeroterm.com",
+  "repository": {
+    "url": "https://github.com/ticklayer/zeroterm",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.zeroterm.com/mcp",
+      "headers": [
+        {
+          "name": "X-ZeroTerm-Provider",
+          "description": "Optional BYOK provider slug for live market tools (massive, alpaca, finnhub, tradier). Public SEC/Treasury/quant tools require no headers.",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "X-ZeroTerm-Api-Key",
+          "description": "Optional user-owned BYOK API key for live market tools (stateless passthrough, zero persistence).",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "X-ZeroTerm-Api-Secret",
+          "description": "Optional user-owned Alpaca API secret key (required only when X-ZeroTerm-Provider is alpaca).",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "X-ZeroTerm-Sandbox",
+          "description": "Optional boolean ('true') to route Tradier BYOK requests to sandbox.tradier.com.",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "X-ZeroTerm-Feed",
+          "description": "Optional Alpaca equities feed override ('iex' or 'sip'; defaults to 'iex', with automatic 403 SIP-to-IEX fallback).",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
