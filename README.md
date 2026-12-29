@@ -1,5 +1,7 @@
 # ZeroTerm — Zero-JS Financial Data Terminal & Remote MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ticklayer-zeroterm-fd1e9b20/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ticklayer-zeroterm-fd1e9b20)
+
 Canonical site: [https://www.zeroterm.com](https://www.zeroterm.com)
 
 ZeroTerm is an independent, **zero-JavaScript** (`0 KB` client JS, `Content-Security-Policy: script-src 'none'`), zero-runtime-dependency financial data terminal and **24-tool Remote MCP server** running on Cloudflare Workers. Public pages serve deterministic edge-computed analytics from precomputed R2 snapshots (`<= 2` R2 reads/request, zero hot-path D1 queries), paired with a stateless 4-provider Bring-Your-Own-Key (BYOK) live equities & options plane (`/live/*`).
